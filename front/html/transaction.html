@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Transaction | SecureFinance AI</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/transaction.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">SecureFinance AI</div>
+    <ul>
+        <li onclick="location.href='dashboard.html'">Home</li>
+        <li onclick="location.href='balance.html'">Balance</li>
+        <li>Transaction</li>
+        <li onclick="location.href='history.html'">History</li>
+        <li onclick="location.href='login.html'">Logout</li>
+    </ul>
+</nav>
+
+<div class="transaction-container">
+    <h2>Make Transaction</h2>
+
+    <input type="number" id="amount" placeholder="Amount">
+    
+    <select id="type">
+        <option value="CREDIT">Credit</option>
+        <option value="DEBIT">Debit</option>
+    </select>
+
+    <input type="text" placeholder="Purpose (optional)">
+
+    <button onclick="sendTransaction()">Submit Transaction</button>
+</div>
+
+<script src="../js/transaction.js"></script>
+</body>
+</html>

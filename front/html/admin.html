@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Admin Analytics</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">SecureFinance AI</div>
+    <ul>
+        <li onclick="location.href='dashboard.html'">Home</li>
+        <li onclick="location.href='balance.html'">Balance</li>
+        <li onclick="location.href='transaction.html'">Transaction</li>
+        <li onclick="location.href='history.html'">History</li>
+        <li>Admin</li>
+        <li onclick="location.href='login.html'">Logout</li>
+    </ul>
+</nav>
+
+<div class="admin-container">
+    <h2>Admin Dashboard</h2>
+
+    <div class="admin-stats">
+        <div class="stat-card">
+            <h4>Total Users</h4>
+            <p id="users">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h4>Fraud Alerts</h4>
+            <p id="frauds">0</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <canvas id="riskChart"></canvas>
+    </div>
+
+    <div class="card">
+        <canvas id="trendChart"></canvas>
+    </div>
+
+    <div class="card">
+        <h3>Fraud Logs</h3>
+        <ul id="fraudList"></ul>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>

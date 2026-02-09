@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dashboard | SecureFinance AI</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">SecureFinance AI</div>
+    <ul>
+        <li>Home</li>
+        <li onclick="location.href='balance.html'">Balance</li>
+        <li onclick="location.href='transaction.html'">Transaction</li>
+        <li onclick="location.href='history.html'">History</li>
+        <li onclick="location.href='admin.html'">Admin</li>
+        <li onclick="location.href='login.html'">Logout</li>
+    </ul>
+</nav>
+
+<div class="dashboard-container">
+
+    <h2>User Dashboard</h2>
+
+    <!-- Stats -->
+    <div class="stats">
+        <div class="stat-card">
+            <h4>Last Transaction</h4>
+            <p id="lastTxn">₹50000</p>
+        </div>
+
+        <div class="stat-card">
+            <h4>Risk Status</h4>
+            <span id="riskBadge" class="badge">High</span>
+        </div>
+    </div>
+
+    <!-- Balance -->
+    <div class="card">
+        <h3>Account Balance</h3>
+        <p id="balance">₹0</p>
+    </div>
+
+    <!-- Risk Meter -->
+    <div class="card">
+        <h3>Risk Meter</h3>
+        <div class="risk-bar">
+            <div id="riskLevel" class="risk-fill"></div>
+        </div>
+        <p id="riskText">Checking...</p>
+    </div>
+
+    <!-- 🔥 REQUIRED FOR JS -->
+    <div class="card">
+        <h3>Fraud Timeline</h3>
+        <ul id="timeline" class="timeline"></ul>
+    </div>
+
+    <button onclick="location.href='transaction.html'">Make Transaction</button>
+
+</div>
+
+<script src="../js/dashboard.js"></script>
+</body>
+</html>

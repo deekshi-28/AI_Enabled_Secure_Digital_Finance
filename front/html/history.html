@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Transaction History</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/history.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">SecureFinance AI</div>
+    <ul>
+        <li onclick="location.href='dashboard.html'">Home</li>
+        <li onclick="location.href='balance.html'">Balance</li>
+        <li onclick="location.href='transaction.html'">Transaction</li>
+        <li>History</li>
+        <li onclick="location.href='login.html'">Logout</li>
+    </ul>
+</nav>
+
+<div class="history-container">
+    <h2>Transaction History</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Amount</th>
+                <th>Type</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+        <tbody id="historyTable"></tbody>
+    </table>
+</div>
+
+<script src="../js/dashboard.js"></script>
+</body>
+</html>

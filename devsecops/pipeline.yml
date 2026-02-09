@@ -1,0 +1,16 @@
+stages:
+  - security_scan
+  - test
+  - deploy
+
+security_scan:
+  script:
+    - bandit -r backend/
+
+unit_tests:
+  script:
+    - pytest
+
+deploy:
+  script:
+    - echo "Deploying securely..."

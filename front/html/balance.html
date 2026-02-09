@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Balance | SecureFinance AI</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/balance.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">SecureFinance AI</div>
+    <ul>
+        <li onclick="location.href='dashboard.html'">Home</li>
+        <li>Balance</li>
+        <li onclick="location.href='transaction.html'">Transaction</li>
+        <li onclick="location.href='history.html'">History</li>
+        <li onclick="location.href='login.html'">Logout</li>
+    </ul>
+</nav>
+
+<div class="balance-container">
+    <h2>Your Balance</h2>
+    <p id="balance">₹0</p>
+
+    <button onclick="loadBalance()">Check Balance</button>
+</div>
+
+<script src="../js/dashboard.js"></script>
+</body>
+</html>

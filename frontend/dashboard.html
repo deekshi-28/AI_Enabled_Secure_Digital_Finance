@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>User Dashboard</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<div class="container dashboard">
+
+    <h2>User Dashboard</h2>
+
+    <!-- Quick Stats -->
+    <div class="stats-row">
+        <div class="stat-card">
+            <h4>Last Transaction</h4>
+            <p id="lastTxn">₹3000 CREDIT</p>
+        </div>
+
+        <div class="stat-card">
+            <h4>Risk Status</h4>
+            <span id="riskBadge" class="badge high">HIGH</span>
+        </div>
+    </div>
+
+    <!-- Balance -->
+    <div class="card balance">
+        <h3>💰 Balance</h3>
+        <p id="balance">₹0</p>
+    </div>
+
+    <!-- Risk Meter -->
+    <div class="card">
+        <h3>⚠️ Risk Meter</h3>
+        <div class="risk-bar">
+            <div id="riskLevel" class="risk-fill"></div>
+        </div>
+        <p id="riskText">Checking...</p>
+    </div>
+
+    <!-- Fraud Timeline -->
+    <div class="card">
+        <h3>🕒 Fraud Timeline</h3>
+        <ul id="timeline" class="timeline"></ul>
+    </div>
+
+    <button onclick="location.href='transaction.html'">
+        Make Transaction
+    </button>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</html>
